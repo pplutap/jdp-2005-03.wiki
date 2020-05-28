@@ -11,3 +11,6 @@
 Proponuję tak jak w kursie:
 * dla kontrolera: "/v1/ecommercee/"
 * dla metod odpowiednio get/delete/update/create{nazwaObiektu} np "getProduts" "getProduct" "deleteProduct" itp.
+
+## 3. Propozycja zależności pomiędzy encjami projektu:
+![Zależności pomiędzy encjami](https://snipboard.io/YM7UAj.jpg)
