@@ -1,0 +1,1 @@
+pakiet powinien nazywać się "controller" zamiast "controler" 
