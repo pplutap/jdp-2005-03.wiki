@@ -9,8 +9,11 @@
 
 **2. mapowanie kontrolerów i ich metod**
 Proponuję tak jak w kursie:
-* dla kontrolera: "/v1/ecommercee/"
+* dla kontrolera: "/v1/ecommercee/<nazwa_encji>" czyli np. /v1/ecommercee/product - update zgodnie z propozycją Tomasza
 * dla metod odpowiednio get/delete/update/create{nazwaObiektu} np "getProduts" "getProduct" "deleteProduct" itp.
 
 ## 3. Propozycja zależności pomiędzy encjami projektu:
 ![Zależności pomiędzy encjami](https://snipboard.io/YM7UAj.jpg)
+
+## 4. Propozycja konwencji przy tworzeniu encji - adnotacje dodawane przy akcesoriach (getter`ach) nie przy polach klasy zawierającej encje.
+
