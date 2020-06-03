@@ -13,7 +13,7 @@ Proponuję tak jak w kursie:
 * dla metod odpowiednio get/delete/update/create{nazwaObiektu} np "getProduts" "getProduct" "deleteProduct" itp.
 
 ## 3. Propozycja zależności pomiędzy encjami projektu:
-![Zależności pomiędzy encjami](https://snipboard.io/YM7UAj.jpg)
+![Zależności pomiędzy encjami](https://snipboard.io/AJix7d.jpg)
 
 ## 4. Propozycja konwencji przy tworzeniu encji - adnotacje dodawane przy akcesoriach (getter`ach) nie przy polach klasy zawierającej encje.
 
